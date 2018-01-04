@@ -24,4 +24,8 @@ page2:以FPGA为中心的电路板结构图，电源分布图，FMC IO量化分�
 2018-1-4:
 1. P2: 修改电源描述结构图
 2. P2： JTAG & USB module处 TDI与TDO反了
-3. P3: 所有MGT信号均分、成组分配到FMC J1B和J1D bank;MGT时钟信号连接到FMC J1B和J1D的GBTCLK引脚
+3. P3-4: 所有MGT信号均分、成组分配到FMC J1B和J1D bank;MGT时钟信号连接到FMC J1B和J1D的GBTCLK引脚，其他IO也重新编排
+4. P13-15：将空闲IO接到FMC
+5. 查WIFI电路
+6. 查树莓派的原理图
+7. P17: 将空闲MGT接到FMC, 修改MGTCLK的名字
