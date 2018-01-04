@@ -19,4 +19,9 @@
 page1:历史版本与修改概要说明
 page2:以FPGA为中心的电路板结构图，电源分布图，FMC IO量化分类
 电源分布图：修改小错误
-2. 
+
+
+2018-1-4:
+1. P2: 修改电源描述结构图
+2. P2： JTAG & USB module处 TDI与TDO反了
+3. P3: 所有MGT信号均分、成组分配到FMC J1B和J1D bank;MGT时钟信号连接到FMC J1B和J1D的GBTCLK引脚
