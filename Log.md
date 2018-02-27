@@ -2,6 +2,8 @@ DATE version: https://alice-daq.web.cern.ch/products/date-downloads
 
 https://alice-daq.web.cern.ch/products/date-installation-and-configuration
 
+https://alice-daq.web.cern.ch/products/howto-configure-alice-daq-yum-repository
+
 http://research2.fit.edu/hep_labA/documents/DATEInstallation.pdf
 
 Freshly install SLC6 from network boot.
