@@ -1,3 +1,7 @@
+yum search firefox  
+yum update firefox.x86_64
+
+
 DATE version: https://alice-daq.web.cern.ch/products/date-downloads
 
 https://alice-daq.web.cern.ch/products/date-installation-and-configuration
